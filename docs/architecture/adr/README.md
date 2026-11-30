@@ -22,6 +22,7 @@
 | [0018](0018-service-applications.md) | Service applications: separately deployed apps on IntraForge storage, identity and audit | Accepted |
 | [0025](0025-feature-groups.md) | Feature groups: chosen in Setup, changed by the Super Administrator, refused by the server | Accepted |
 | [0026](0026-app-access-requests.md) | Access requests from each app, approved by an administrator, confirmed by a single-use link; the owner's phone approver | Accepted |
+| [0027](0027-app-family.md) | The IntraForge app family: one shared kit, one registry, one design | Accepted |
 
 New architecturally significant decisions get a new numbered ADR here
 rather than silently changing behavior described in an existing one.
